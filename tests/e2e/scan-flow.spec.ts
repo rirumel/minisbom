@@ -61,12 +61,15 @@ test.describe("MiniSBOM — Core Scan Flow", () => {
     // Default is English
     await expect(page.getByText("Paste Content")).toBeVisible();
 
+    // The language toggle is inside the header
+    const header = page.locator("header");
+
     // Switch to German
-    await page.getByRole("button", { name: "DE" }).click();
+    await header.getByRole("button", { name: "DE", exact: true }).click();
     await expect(page.getByText("Inhalt einfügen")).toBeVisible();
 
     // Switch back
-    await page.getByRole("button", { name: "EN" }).click();
+    await header.getByRole("button", { name: "EN", exact: true }).click();
     await expect(page.getByText("Paste Content")).toBeVisible();
   });
 
