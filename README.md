@@ -21,8 +21,7 @@ It won't replace a full SBOM pipeline. But it will tell you, right now, whether 
 
 | Environment | URL |
 |---|---|
-| Production | _coming soon_ |
-| Vercel Preview | _coming soon_ |
+| Vercel Preview | [https://minisbom.vercel.app/](https://minisbom.vercel.app/) |
 
 ---
 
